@@ -106,6 +106,8 @@ on:
           - "waveshare-c5-tft"
           - "waveshare-c5-35"
           - "xk404"
+          - ESP-General
+
 
 jobs:
   compile_selected:
